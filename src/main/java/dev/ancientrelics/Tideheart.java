@@ -15,6 +15,7 @@ import net.minecraft.item.tooltip.TooltipType;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
+import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
@@ -72,6 +73,22 @@ final class Tideheart extends Item {
         return TypedActionResult.success(player.getStackInHand(hand), world.isClient);
     }
 
+    @Override
+    public boolean postHit(ItemStack stack, LivingEntity target, LivingEntity attacker) {
+        // The Sentinel plays the exposed core, phase change or finishing blow instead.
+        if (target.getWorld() instanceof ServerWorld world && !(target instanceof TideSentinel)) {
+            var sound = this == EMBERBLADE ? RelicSounds.BLADE_HIT
+                : this == STORMSPEAR ? RelicSounds.SPEAR_HIT : RelicSounds.STAFF_HIT;
+            weaponSound(world, target, sound, 0.65F);
+        }
+        return super.postHit(stack, target, attacker);
+    }
+
+    private static void weaponSound(ServerWorld world, LivingEntity source, SoundEvent sound, float volume) {
+        world.playSound(null, source.getX(), source.getBodyY(0.5), source.getZ(), sound,
+            SoundCategory.PLAYERS, volume, 0.96F + world.random.nextFloat() * 0.08F);
+    }
+
     static void pulse(PlayerEntity player) {
         if (!(player.getWorld() instanceof ServerWorld world) || !player.isAlive() || player.isSpectator()) return;
         ItemStack relic = heldBy(player);
@@ -83,7 +100,8 @@ final class Tideheart extends Item {
             mob -> mob instanceof Monster && mob.isAlive()
                 && (!(mob instanceof TideSentinel boss) || !relic.isOf(TIDEHEART) && boss.exposedTo(player))
                 && !mob.isTeammate(player) && player.squaredDistanceTo(mob) <= range * range && player.canSee(mob));
-        boolean hit = relic.isOf(TIDEHEART) && TideSentinel.reflect(player, range);
+        boolean bossCue = relic.isOf(TIDEHEART) && TideSentinel.reflect(player, range);
+        boolean hit = bossCue;
         int kind = relic.isOf(TIDEHEART) ? RelicWave.TIDE : relic.isOf(EMBERBLADE) ? RelicWave.EMBER : RelicWave.STORM;
         List<Vec3d> chain = new ArrayList<>();
         if (kind == RelicWave.STORM) targets = chainTargets(player, targets, rank(relic) + 2);
@@ -97,6 +115,7 @@ final class Tideheart extends Item {
                 if (kind == RelicWave.STORM) chain.add(mob.getPos().add(0, mob.getHeight() * 0.5, 0));
                 if (mob.damage(player.getDamageSources().playerAttack(player), damage)) {
                     hit = true;
+                    if (mob instanceof TideSentinel) bossCue = true;
                     if (kind == RelicWave.EMBER && !mob.isFireImmune()) mob.setOnFireFor(2 + rank(relic));
                 }
             }
@@ -105,6 +124,15 @@ final class Tideheart extends Item {
         int ticks = !hit ? 10 : path == 2 ? delay * 2 / 3 : delay;
         for (Item weapon : WEAPONS) player.getItemCooldownManager().set(weapon, ticks);
         new RelicWave(player.getPos(), kind, hit ? range : 1, chain).broadcast(world);
+        if (!bossCue) {
+            var sound = switch (kind) {
+                case RelicWave.EMBER -> RelicSounds.EMBER;
+                case RelicWave.STORM -> RelicSounds.STORM;
+                default -> RelicSounds.TIDE;
+            };
+            if (hit) weaponSound(world, player, sound, 0.85F);
+            else player.playSoundToPlayer(sound, SoundCategory.PLAYERS, 0.23F, 0.85F);
+        }
         if (!hit) {
             player.sendMessage(targets.isEmpty() ? Text.translatable("tideheart.empty", range)
                 : Text.translatable("tideheart.resisted"), true);
@@ -115,14 +143,8 @@ final class Tideheart extends Item {
         int points = Math.min(MAX_RESONANCE, relic.getOrDefault(RESONANCE, 0) + 1);
         relic.set(RESONANCE, points);
         Quests.onHit(player, relic.getItem());
-        var sound = switch (kind) {
-            case RelicWave.EMBER -> SoundEvents.ITEM_FIRECHARGE_USE;
-            case RelicWave.STORM -> SoundEvents.ENTITY_LIGHTNING_BOLT_IMPACT;
-            default -> SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME;
-        };
-        world.playSound(null, player.getBlockPos(), sound, SoundCategory.PLAYERS, 0.7F, 1.1F);
         if (rank(relic) > oldRank) {
-            world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_PLAYER_LEVELUP, SoundCategory.PLAYERS, 0.65F, 1.4F);
+            if (!bossCue) player.playSoundToPlayer(SoundEvents.ENTITY_PLAYER_LEVELUP, SoundCategory.PLAYERS, 0.65F, 1.4F);
             player.sendMessage(Text.translatable("tideheart.upgrade", rank(relic), radius(relic)), true);
         }
     }

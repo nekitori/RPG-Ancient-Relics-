@@ -1,4 +1,4 @@
-# Ancient Relics · 0.2.0
+# Ancient Relics · 0.2.1
 
 **Minecraft Java 1.21.1 · Fabric · JDK 21**
 
@@ -18,7 +18,7 @@ Open [START-HERE.html](START-HERE.html) locally or use the terminal at the repo 
 | Run server GameTests | `.\gradlew.bat runGameTest` | `sh ./gradlew runGameTest` |
 | Build the mod | `.\gradlew.bat build` | `sh ./gradlew build` |
 
-Build output: `build/libs/ancient-relics-0.2.0.jar`.
+Build output: `build/libs/ancient-relics-0.2.1.jar`.
 
 ## Find the Tide Beacon
 
@@ -42,9 +42,9 @@ For a quick test, start a **new Creative world** on Normal with commands enabled
 
 | Cue | Response |
 | --- | --- |
-| [Gold crystal](art/playtest/reflect.png) and **Pulse now!** | Right-click the staff to reflect the orb. |
-| [Red-hot cracks](art/playtest/embers.png) | Sidestep the charge. The direction is locked during the wind-up. |
-| [Violet foam](art/playtest/foam.png) | Run clear of the marked ground before the geyser erupts. |
+| [Gold crystal](art/playtest/reflect.png) and a short chime | Right-click the staff to reflect the orb. |
+| [Red-hot cracks](art/playtest/embers.png) and three metallic scrapes | Sidestep the charge. The direction is locked during the wind-up. |
+| [Violet foam](art/playtest/foam.png) and bubbling | Run clear of the marked ground before the geyser erupts. |
 | **Strike the core!** | Close in after a dash or reflected orb. Land timed left-clicks with the blade while the shield is down. |
 
 At 18 of 36 health, the Sentinel [changes color](art/playtest/phase-ii.png), speeds up and can mark two zones at once. The server simulates the duel for the summoner; bystanders cannot strike the boss or take damage from its attacks. The warnings adapt to [steps and snow](art/playtest/steps.png) without changing blocks. The stone floor in the combat shots was built for the playtest; only the lighthouse generates naturally.
@@ -78,7 +78,7 @@ All relics share a cooldown. Misses cost 10 ticks and give no resonance. To rest
 ## Assets
 
 - **Beacon:** from the repo root, run `python -B art/structures/tide_beacon.py` to regenerate the [NBT template](src/main/resources/data/ancient_relics/structure/tide_beacon.nbt). The [chest loot](src/main/resources/data/ancient_relics/loot_table/chests/tide_beacon.json) is separate.
-- **Sound:** four [combat effects](src/main/resources/assets/ancient_relics/sounds.json) were generated with Codex Sound: parry, rush, geyser and shatter.
+- **Sound:** [20 effects](src/main/resources/assets/ancient_relics/sounds.json) cut and layered from Codex Sound recordings. Each weapon has a distinct cast and melee hit. The Sentinel's warnings lead its attacks, and parries and core reactions replace the normal weapon sound. Open [the local listening guide](START-HERE.html#sounds) to compare them. All have English and Spanish subtitles.
 - **Art:** edit the [staff icon](art/tideheart.vectorcraft) or [weapon SVGs](art/weapons/) in VectorCraft. Export transparent 32×32 PNGs to [textures/item](src/main/resources/assets/ancient_relics/textures/item/) for the menu. The 3D weapons use a separate [palette](art/weapons/alloy.svg) exported to `textures/item/alloy.png`. Run `node art/weapons/models.cjs` to regenerate the three models, then `node art/weapons/arsenal.cjs` for the [illustrated field guide](art/weapons/arsenal.svg).
 
 Use [GameTests](src/gametest/java/dev/ancientrelics/) for server rules. Check HUD, menu, particles, sound and multiplayer behavior in-game. The [screenshots](art/playtest/) are from single-player playtests.

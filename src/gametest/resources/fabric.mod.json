@@ -9,7 +9,8 @@
       "dev.ancientrelics.TideheartGameTest",
       "dev.ancientrelics.RelicGameTest",
       "dev.ancientrelics.SentinelGameTest",
-      "dev.ancientrelics.BeaconGameTest"
+      "dev.ancientrelics.BeaconGameTest",
+      "dev.ancientrelics.SoundGameTest"
     ]
   }
 }

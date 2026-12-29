@@ -78,9 +78,14 @@ details a{display:inline-block;margin-top:9px}
 .shot{display:block;text-decoration:none;color:var(--sea);font-size:15px;font-weight:600}
 .shot img{display:block;width:100%;height:auto;margin-bottom:8px;outline:1px solid #173246}
 .shot:hover span{text-decoration:underline}
-details .grid,.cues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:12px}
-.cues{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));font-size:15px;font-weight:600}
-.cues audio{display:block;width:100%;height:38px;margin-top:7px}
+details .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:12px}
+#sounds h3{margin-top:24px}
+.cues{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cues a{display:flex;align-items:center;gap:10px;flex:1 1 165px;min-height:48px;margin:0;padding:8px 12px;border:1px solid var(--rule);background:#fffdf6;text-decoration:none;font-size:15px;font-weight:600}
+.cues.weapons a{flex-basis:max(255px,28%)}
+.cues a::after{content:"";margin-left:auto;border:6px solid transparent;border-left:9px solid currentColor;border-right:0}
+.cues a:hover{border-color:var(--sea)}
+.cues a[aria-current]{background:var(--sea);color:white}
 @media(max-width:600px){.arsenal small{display:none}.arsenal strong{overflow-wrap:anywhere}.arsenal{margin-top:22px;padding:12px 0 14px}.arsenal figcaption{margin-top:8px}}
 .steps{padding:0;list-style:none;counter-reset:steps}
 .steps li{counter-increment:steps;position:relative;padding-left:44px}
@@ -154,7 +159,7 @@ body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:
 <section class="hero">
   <div class="scene" aria-hidden="true"><img src="art/tidal-ruins.svg" alt=""><img src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png" alt="" class="pixel relic"></div>
   <div class="wrap headline">
-    <div class="version">0.2.0 · Fabric · Java 1.21.1</div>
+    <div class="version">0.2.1 · Fabric · Java 1.21.1</div>
     <h1>Ancient Relics</h1>
     <p data-es="Encontrá el bastón del faro y usá la fuerza del Custodio en su contra para ganar la Lanza de tormenta.">Find the staff in the lighthouse and turn the Sentinel’s power against it to earn Stormspear.</p>
     <div class="call"><a class="cta" href="#play"><span data-es="Jugar la misión">Play the quest</span><span aria-hidden="true">↓</span></a><a href="#tools" class="alt" data-es="Qué necesitás">What you need</a></div>
@@ -174,7 +179,7 @@ body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:
     </details>
     <details>
       <summary data-es="¿Ya usás un launcher?">Already using a launcher?</summary>
-      <p data-es="Para jugar fuera del proyecto, usá un perfil de prueba de Java 1.21.1 con Fabric Loader 0.20.1. Poné Fabric API 0.116.19 para 1.21.1 y solo ancient-relics-0.2.0.jar de build/libs en la carpeta mods. No cargues dos versiones del mod a la vez.">Outside the project, use a separate Java 1.21.1 profile with Fabric Loader 0.20.1. Put Fabric API 0.116.19 for 1.21.1 and only ancient-relics-0.2.0.jar from build/libs into its mods folder. Don't load two versions of the mod together.</p>
+      <p data-es="Para jugar fuera del proyecto, usá un perfil de prueba de Java 1.21.1 con Fabric Loader 0.20.1. Poné Fabric API 0.116.19 para 1.21.1 y solo ancient-relics-0.2.1.jar de build/libs en la carpeta mods. No cargues dos versiones del mod a la vez.">Outside the project, use a separate Java 1.21.1 profile with Fabric Loader 0.20.1. Put Fabric API 0.116.19 for 1.21.1 and only ancient-relics-0.2.1.jar from build/libs into its mods folder. Don't load two versions of the mod together.</p>
       <a href="https://fabricmc.net/use/installer/" data-es="Instalador de Fabric ↗">Fabric installer ↗</a>
     </details>
   </div>
@@ -254,23 +259,53 @@ body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:
     </div>
   </details>
   <details>
-    <summary data-es="Avisos de combate y sonidos del Custodio">Reading the Sentinel’s attacks</summary>
+    <summary data-es="Cómo anticipar los ataques del Custodio">Reading the Sentinel’s attacks</summary>
     <div class="grid">
       <a class="shot" href="art/playtest/embers.png"><img src="art/playtest/embers.png" width="1176" height="704" alt=""><span data-es="Embestida · Esquivá hacia un costado →">Rush · Step to the side →</span></a>
       <a class="shot" href="art/playtest/foam.png"><img src="art/playtest/foam.png" width="1176" height="704" alt=""><span data-es="Géiser · Salí de la espuma →">Geyser · Get clear of the foam →</span></a>
     </div>
-    <p class="note" data-es="Escuchá los cuatro efectos de Codex Sound. En fase II, fijate también en el suelo a tu lado: puede salir otro géiser.">Listen to the four Codex Sound effects. In phase II, check the ground beside you: a second geyser can appear.</p>
-    <div class="cues">
-      <div><span id="cue-parry" data-es="Devolución">Parry</span><audio controls preload="none" aria-labelledby="cue-parry" src="src/main/resources/assets/ancient_relics/sounds/parry.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/parry.ogg">OGG</a></audio></div>
-      <div><span id="cue-rush" data-es="Embestida">Rush</span><audio controls preload="none" aria-labelledby="cue-rush" src="src/main/resources/assets/ancient_relics/sounds/rush.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/rush.ogg">OGG</a></audio></div>
-      <div><span id="cue-geyser" data-es="Géiser">Geyser</span><audio controls preload="none" aria-labelledby="cue-geyser" src="src/main/resources/assets/ancient_relics/sounds/geyser.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/geyser.ogg">OGG</a></audio></div>
-      <div><span id="cue-shatter" data-es="Victoria">Victory</span><audio controls preload="none" aria-labelledby="cue-shatter" src="src/main/resources/assets/ancient_relics/sounds/shatter.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/shatter.ogg">OGG</a></audio></div>
-    </div>
+    <p class="note" data-es="Tres roces metálicos te avisan de la embestida. Si oís burbujas, salí de la espuma. En fase II puede aparecer otro géiser a tu lado.">Three metallic scrapes warn you of the rush. When you hear bubbling, move out of the foam. In phase II another geyser can appear beside you.</p>
     <p class="note" data-es="El faro se genera en el mundo. La plataforma de piedra se construyó solo para esta prueba. Las marcas se adaptan al terreno sin cambiar los bloques.">The beacon generates naturally. The stone platform was built for this playtest only. The warnings follow the terrain without changing blocks.</p>
     <div class="docs">
       <a href="art/playtest/phase-ii.png" data-es="Ver la fase II →">See phase II →</a>
       <a href="art/playtest/steps.png" data-es="Brasas sobre escalones →">Embers on steps →</a>
       <a href="art/playtest/foam-steps.png" data-es="Espuma sobre losas →">Foam on slabs →</a>
+    </div>
+  </details>
+  <details id="sounds">
+    <summary data-es="Escuchá las armas y los ataques del Custodio">Listen to the weapons and the Sentinel’s attacks</summary>
+    <p class="note" data-es="Probá primero los avisos sin mirar la pantalla. Cuando oigas el tintineo del destello dorado, hacé clic derecho con el bastón. En el juego podés activar los subtítulos para ver cada señal.">Try the warnings without looking at the screen. On the chime that marks the gold flash, right-click with the staff. You can also turn on in-game subtitles for every cue.</p>
+    <h3 data-es="Armas · habilidad y golpe">Weapons · ability and melee hit</h3>
+    <div class="cues weapons">
+      <a id="cue-tide" href="src/main/resources/assets/ancient_relics/sounds/tide.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png"><span data-es="Bastón · Pulso de marea">Staff · Tidal Pulse</span></a>
+      <a id="cue-ember" href="src/main/resources/assets/ancient_relics/sounds/ember.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/emberblade.png"><span data-es="Hoja · Círculo de brasas">Blade · Ember Ring</span></a>
+      <a id="cue-storm" href="src/main/resources/assets/ancient_relics/sounds/storm.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/stormspear.png"><span data-es="Lanza · Arco eléctrico">Spear · Chain Lightning</span></a>
+      <a id="cue-staff_hit" href="src/main/resources/assets/ancient_relics/sounds/staff_hit.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png"><span data-es="Bastón · golpe">Staff · strike</span></a>
+      <a id="cue-blade_hit" href="src/main/resources/assets/ancient_relics/sounds/blade_hit.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/emberblade.png"><span data-es="Hoja · tajo">Blade · slash</span></a>
+      <a id="cue-spear_hit" href="src/main/resources/assets/ancient_relics/sounds/spear_hit.ogg"><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/stormspear.png"><span data-es="Lanza · estocada">Spear · thrust</span></a>
+    </div>
+    <h3 data-es="Orbe · cuándo devolverlo">Orb · when to reflect</h3>
+    <div class="cues">
+      <a id="cue-charge" href="src/main/resources/assets/ancient_relics/sounds/charge.ogg"><span data-es="Carga del orbe">Orb charging</span></a>
+      <a id="cue-orb" href="src/main/resources/assets/ancient_relics/sounds/orb.ogg"><span data-es="Lanzamiento">Orb launch</span></a>
+      <a id="cue-ready" href="src/main/resources/assets/ancient_relics/sounds/ready.ogg"><span data-es="Dorado · ¡ahora!">Gold · reflect now!</span></a>
+      <a id="cue-parry" href="src/main/resources/assets/ancient_relics/sounds/parry.ogg"><span data-es="Devolución">Staff parry</span></a>
+      <a id="cue-orb_hit" href="src/main/resources/assets/ancient_relics/sounds/orb_hit.ogg"><span data-es="Impacto del orbe">Orb impact</span></a>
+    </div>
+    <h3 data-es="Esquivas · aviso e impacto">Dodges · warning and impact</h3>
+    <div class="cues">
+      <a id="cue-rush_warning" href="src/main/resources/assets/ancient_relics/sounds/rush_warning.ogg"><span data-es="Aviso · tres roces">Warning · metal scrapes</span></a>
+      <a id="cue-rush" href="src/main/resources/assets/ancient_relics/sounds/rush.ogg"><span data-es="Embestida">Rush</span></a>
+      <a id="cue-geyser_warning" href="src/main/resources/assets/ancient_relics/sounds/geyser_warning.ogg"><span data-es="Aviso · burbujas">Warning · bubbling</span></a>
+      <a id="cue-geyser" href="src/main/resources/assets/ancient_relics/sounds/geyser.ogg"><span data-es="Erupción del géiser">Geyser eruption</span></a>
+    </div>
+    <h3 data-es="Custodio · fases del duelo">Sentinel · duel phases</h3>
+    <div class="cues">
+      <a id="cue-wake" href="src/main/resources/assets/ancient_relics/sounds/wake.ogg"><span data-es="Despertar">Awakening</span></a>
+      <a id="cue-stun" href="src/main/resources/assets/ancient_relics/sounds/stun.ogg"><span data-es="Guardia rota">Guard break</span></a>
+      <a id="cue-core_hit" href="src/main/resources/assets/ancient_relics/sounds/core_hit.ogg"><span data-es="Golpe al núcleo">Core strike</span></a>
+      <a id="cue-fury" href="src/main/resources/assets/ancient_relics/sounds/fury.ogg"><span data-es="Inicio de la fase II">Phase II begins</span></a>
+      <a id="cue-shatter" href="src/main/resources/assets/ancient_relics/sounds/shatter.ogg"><span data-es="Núcleo destruido">Core shattered</span></a>
     </div>
   </details>
   <details>
@@ -340,7 +375,7 @@ body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:
       <p class="note" data-es="En PowerShell, en la raíz del proyecto. La primera línea selecciona el JDK local solo para esta sesión.">Run in PowerShell at the project root. The first line selects the local JDK for this session only.</p>
       <div class="line"><code>$env:JAVA_HOME = (Resolve-Path .\.tools\jdk-21).Path
 .\gradlew.bat build</code></div>
-      <p class="note" data-es="El build ejecuta los GameTests de servidor y deja ancient-relics-0.2.0.jar en build/libs. Probá el aspecto, el sonido y el multijugador por separado.">The build runs server GameTests and puts ancient-relics-0.2.0.jar in build/libs. Check visuals, sound and multiplayer separately.</p>
+      <p class="note" data-es="El build ejecuta los GameTests de servidor y deja ancient-relics-0.2.1.jar en build/libs. Probá el aspecto, el sonido y el multijugador por separado.">The build runs server GameTests and puts ancient-relics-0.2.1.jar in build/libs. Check visuals, sound and multiplayer separately.</p>
       <a href="src/gametest/java/dev/ancientrelics/" data-es="Leer los GameTests →">Read the GameTests →</a>
     </div>
   </div>
@@ -378,8 +413,26 @@ body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:
 </section>
 </div>
 </main>
-<footer><div class="wrap"><span>Ancient Relics · 0.2.0</span><a href="#top" data-es="Volver arriba ↑">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span>Ancient Relics · 0.2.1</span><a href="#top" data-es="Volver arriba ↑">Back to top ↑</a></div></footer>
 <script>
+if (location.hash === '#sounds') document.getElementById('sounds').open = true;
+const preview = new Audio();
+for (const cue of document.querySelectorAll('.cues a')) {
+  cue.onclick = event => {
+    if (event.ctrlKey || event.shiftKey || event.metaKey || event.altKey || !preview.canPlayType('audio/ogg')) return;
+    event.preventDefault();
+    document.querySelector('.cues [aria-current]')?.removeAttribute('aria-current');
+    cue.setAttribute('aria-current', 'true');
+    preview.src = cue.href;
+    preview.onended = () => cue.removeAttribute('aria-current');
+    preview.play().catch(error => {
+      if (error.name !== 'AbortError' && preview.src === cue.href) {
+        cue.removeAttribute('aria-current');
+        location.href = cue.href;
+      }
+    });
+  };
+}
 const language = document.getElementById('language');
 const cast = document.getElementById('cast');
 const translations = [...document.querySelectorAll('[data-es]')];

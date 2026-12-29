@@ -4,9 +4,6 @@ import net.minecraft.particle.DustColorTransitionParticleEffect;
 import net.minecraft.particle.DustParticleEffect;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundCategory;
-import net.minecraft.sound.SoundEvents;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
 import org.joml.Vector3f;
 
@@ -63,8 +60,6 @@ final class SentinelFx {
         world.spawnParticles(GOLD, center.x, center.y, center.z, victory ? 38 : 17, 0.48, 0.63, 0.48, 0.38);
         world.spawnParticles(ParticleTypes.ELECTRIC_SPARK, center.x, center.y, center.z,
             victory ? 34 : 12, 0.32, 0.35, 0.32, 0.42);
-        world.playSound(null, BlockPos.ofFloored(center), victory ? RelicSounds.SHATTER : SoundEvents.BLOCK_GLASS_BREAK,
-            SoundCategory.HOSTILE, victory ? 1.2F : 0.6F, victory ? 1 : 1.1F);
         if (!victory) return;
 
         for (int i = 0; i < 16; i++) {

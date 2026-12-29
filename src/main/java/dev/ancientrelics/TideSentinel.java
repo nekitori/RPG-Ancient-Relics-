@@ -18,6 +18,7 @@ import net.minecraft.entity.mob.MobEntity;
 import net.minecraft.entity.mob.Monster;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
+import net.minecraft.network.packet.s2c.play.StopSoundS2CPacket;
 import net.minecraft.particle.DustParticleEffect;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.registry.Registries;
@@ -25,7 +26,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundCategory;
-import net.minecraft.sound.SoundEvents;
+import net.minecraft.sound.SoundEvent;
 import net.minecraft.text.Text;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.util.math.BlockPos;
@@ -172,6 +173,7 @@ final class TideSentinel extends MobEntity implements Monster {
             boss.face(player.getPos());
             boss.cue("sentinel.hover");
             boss.bar.addPlayer(player);
+            boss.announce(RelicSounds.WAKE, 0.8F);
             return true;
         }
         player.sendMessage(Text.translatable("sentinel.no_space"), true);
@@ -216,6 +218,16 @@ final class TideSentinel extends MobEntity implements Monster {
         bar.setName(getName().copy().append(enraged() ? " II · " : " I · ").append(Text.translatable(key)));
     }
 
+    // The duel can stretch past the audible range of a world sound.
+    private void announce(SoundEvent sound, float volume) {
+        // A strike can arrive in the same tick as a guard break. Let its phase change or kill win.
+        if (combatPose() == Pose.STUN && poseTicks() == 0
+            && (sound == RelicSounds.FURY || sound == RelicSounds.SHATTER)) {
+            owner.networkHandler.sendPacket(new StopSoundS2CPacket(RelicSounds.STUN.getId(), SoundCategory.HOSTILE));
+        }
+        owner.playSoundToPlayer(sound, SoundCategory.HOSTILE, volume, 1);
+    }
+
     @Override
     public void tick() {
         super.tick();
@@ -250,13 +262,14 @@ final class TideSentinel extends MobEntity implements Monster {
                     orb = getEyePos();
                     flight = 0;
                     enter(Pose.ORB, "sentinel.incoming");
+                    announce(RelicSounds.ORB, 0.74F);
                 }
             }
             case ORB -> flyOrb(world, relic, hasStaff);
             case WINDUP -> {
-                if (t == duration() - 7) owner.playSoundToPlayer(RelicSounds.RUSH, SoundCategory.HOSTILE, 1, 1);
                 if (t >= duration()) {
                     enter(Pose.DASH, "sentinel.dash");
+                    announce(RelicSounds.RUSH, 0.82F);
                 }
             }
             case DASH -> {
@@ -266,12 +279,15 @@ final class TideSentinel extends MobEntity implements Monster {
                     dashedThrough = true;
                     strikeOwner(enraged() ? 6 : 4);
                 }
-                if (stopped || t >= duration()) stagger(world);
+                if (stopped || t >= duration()) {
+                    stagger(world);
+                    announce(RelicSounds.STUN, 0.8F);
+                }
             }
             case MARK -> {
                 if (t >= duration()) {
                     double radius = markRadius();
-                    world.playSound(null, BlockPos.ofFloored(target), RelicSounds.GEYSER, SoundCategory.HOSTILE, 1, 1);
+                    world.playSound(null, target.x, target.y, target.z, RelicSounds.GEYSER, SoundCategory.HOSTILE, 0.9F, 1);
                     SentinelFx.erupt(world, target, radius);
                     if (secondMark != null) SentinelFx.erupt(world, secondMark, radius);
                     if (inZone(target, radius) || secondMark != null && inZone(secondMark, radius)) {
@@ -311,7 +327,7 @@ final class TideSentinel extends MobEntity implements Monster {
             case CHARGE -> {
                 nextAttack = Pose.WINDUP;
                 enter(Pose.CHARGE, "sentinel.charge");
-                owner.playSoundToPlayer(SoundEvents.ENTITY_BREEZE_CHARGE, SoundCategory.HOSTILE, 1, 1);
+                announce(RelicSounds.CHARGE, 0.74F);
             }
             case WINDUP -> {
                 nextAttack = Pose.MARK;
@@ -319,7 +335,7 @@ final class TideSentinel extends MobEntity implements Monster {
                 warnAt(new Vec3d(getX(), owner.getY(), getZ()), target.withAxis(Direction.Axis.Y, owner.getY()));
                 face(target);
                 enter(Pose.WINDUP, "sentinel.windup");
-                owner.playSoundToPlayer(SoundEvents.ENTITY_WARDEN_SONIC_CHARGE, SoundCategory.HOSTILE, 0.65F, 1.55F);
+                announce(RelicSounds.RUSH_WARNING, 0.8F);
             }
             case MARK -> {
                 nextAttack = Pose.CHARGE;
@@ -334,7 +350,7 @@ final class TideSentinel extends MobEntity implements Monster {
                 }
                 warnAt(target, secondMark == null ? target : secondMark);
                 enter(Pose.MARK, "sentinel.mark");
-                owner.playSoundToPlayer(SoundEvents.BLOCK_RESPAWN_ANCHOR_CHARGE, SoundCategory.HOSTILE, 0.7F, 1.45F);
+                announce(RelicSounds.GEYSER_WARNING, 0.8F);
             }
             default -> throw new IllegalStateException("Invalid sentinel attack " + nextAttack);
         }
@@ -388,14 +404,17 @@ final class TideSentinel extends MobEntity implements Monster {
         int range = Tideheart.radius(relic);
         boolean ready = hasStaff && !owner.getItemCooldownManager().isCoolingDown(AncientRelics.TIDEHEART)
             && orb.squaredDistanceTo(target) <= range * range && !blocked(owner, orb, target);
+        // Keep a reaction window even if the player is standing underneath the Sentinel.
+        boolean arrived = flight >= 16 && orb.squaredDistanceTo(target) <= 0.36;
         if (ready != canReflect(owner)) {
             owner.setAttached(AncientRelics.DUEL, ready);
             cue(ready ? "sentinel.now" : "sentinel.incoming");
-            if (ready) owner.playSoundToPlayer(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, SoundCategory.PLAYERS, 1, 1.7f);
+            if (ready && !arrived) owner.playSoundToPlayer(RelicSounds.READY, SoundCategory.PLAYERS, 0.8F, 1);
         }
-        // Keep a reaction window even if the player is standing underneath the Sentinel.
-        if (flight >= 16 && orb.squaredDistanceTo(target) <= 0.36) {
-            if (!owner.isCreative()) owner.damage(getDamageSources().indirectMagic(this, this), enraged() ? 4 : 3);
+        if (arrived) {
+            if (!owner.isCreative() && owner.damage(getDamageSources().indirectMagic(this, this), enraged() ? 4 : 3)) {
+                world.playSound(null, orb.x, orb.y, orb.z, RelicSounds.ORB_HIT, SoundCategory.HOSTILE, 0.75F, 1);
+            }
             hover();
         }
     }
@@ -424,9 +443,9 @@ final class TideSentinel extends MobEntity implements Monster {
         boolean phaseTwo = enraged();
         setHealth(getHealth() - damage);
         bar.setPercent(getHealth() / getMaxHealth());
-        owner.playSoundToPlayer(SoundEvents.BLOCK_AMETHYST_CLUSTER_BREAK, SoundCategory.HOSTILE, 1, 0.7f);
         world.spawnParticles(ParticleTypes.ELECTRIC_SPARK, getX(), getEyeY(), getZ(), 18, 0.5, 0.5, 0.5, 0.2);
         if (getHealth() <= 0) {
+            announce(RelicSounds.SHATTER, 0.92F);
             SentinelFx.shatter(world, getEyePos(), true);
             discard();
             Quests.onVictory(owner);
@@ -435,6 +454,12 @@ final class TideSentinel extends MobEntity implements Monster {
         if (!phaseTwo && enraged()) {
             bar.setColor(BossBar.Color.PURPLE);
             owner.sendMessage(Text.translatable("sentinel.fury"), true);
+            announce(RelicSounds.FURY, 0.85F);
+        } else if (combatPose() == Pose.ORB) {
+            // A reflected orb shatters the guard; only subsequent strikes hit the exposed core.
+            announce(RelicSounds.STUN, 0.8F);
+        } else if (poseTicks() > 0) {
+            world.playSound(null, getX(), getEyeY(), getZ(), RelicSounds.CORE_HIT, SoundCategory.HOSTILE, 0.75F, 1);
         }
         if (combatPose() == Pose.STUN) cue("sentinel.stun");
     }

@@ -1,15 +1,79 @@
 {
+  "tide": {
+    "subtitle": "subtitles.ancient_relics.tide",
+    "sounds": ["ancient_relics:tide"]
+  },
+  "ember": {
+    "subtitle": "subtitles.ancient_relics.ember",
+    "sounds": ["ancient_relics:ember"]
+  },
+  "storm": {
+    "subtitle": "subtitles.ancient_relics.storm",
+    "sounds": ["ancient_relics:storm"]
+  },
+  "staff_hit": {
+    "subtitle": "subtitles.ancient_relics.staff_hit",
+    "sounds": ["ancient_relics:staff_hit"]
+  },
+  "blade_hit": {
+    "subtitle": "subtitles.ancient_relics.blade_hit",
+    "sounds": ["ancient_relics:blade_hit"]
+  },
+  "spear_hit": {
+    "subtitle": "subtitles.ancient_relics.spear_hit",
+    "sounds": ["ancient_relics:spear_hit"]
+  },
+  "ready": {
+    "subtitle": "subtitles.ancient_relics.ready",
+    "sounds": ["ancient_relics:ready"]
+  },
   "parry": {
     "subtitle": "subtitles.ancient_relics.parry",
     "sounds": ["ancient_relics:parry"]
+  },
+  "wake": {
+    "subtitle": "subtitles.ancient_relics.wake",
+    "sounds": ["ancient_relics:wake"]
+  },
+  "charge": {
+    "subtitle": "subtitles.ancient_relics.charge",
+    "sounds": ["ancient_relics:charge"]
+  },
+  "orb": {
+    "subtitle": "subtitles.ancient_relics.orb",
+    "sounds": ["ancient_relics:orb"]
+  },
+  "orb_hit": {
+    "subtitle": "subtitles.ancient_relics.orb_hit",
+    "sounds": ["ancient_relics:orb_hit"]
+  },
+  "rush_warning": {
+    "subtitle": "subtitles.ancient_relics.rush_warning",
+    "sounds": ["ancient_relics:rush_warning"]
   },
   "rush": {
     "subtitle": "subtitles.ancient_relics.rush",
     "sounds": ["ancient_relics:rush"]
   },
+  "geyser_warning": {
+    "subtitle": "subtitles.ancient_relics.geyser_warning",
+    "sounds": ["ancient_relics:geyser_warning"]
+  },
   "geyser": {
     "subtitle": "subtitles.ancient_relics.geyser",
     "sounds": ["ancient_relics:geyser"]
+  },
+  "stun": {
+    "subtitle": "subtitles.ancient_relics.stun",
+    "sounds": ["ancient_relics:stun"]
+  },
+  "core_hit": {
+    "subtitle": "subtitles.ancient_relics.core_hit",
+    "sounds": ["ancient_relics:core_hit"]
+  },
+  "fury": {
+    "subtitle": "subtitles.ancient_relics.fury",
+    "sounds": ["ancient_relics:fury"]
   },
   "shatter": {
     "subtitle": "subtitles.ancient_relics.shatter",
