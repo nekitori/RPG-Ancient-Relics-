@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Stormspear</title>
+  <g id="Shaft">
+    <path fill="#141027" d="M1 26h3v-2h2v-2h2v-2h2v-2h2v-2h3v-2h3v4h-2v2h-2v2h-2v2h-2v2H8v2H6v3H1Z"/>
+    <path fill="#60479b" d="M2 27h3v-2h2v-2h2v-2h2v-2h2v-2h3v2h-2v2h-2v2h-2v2H8v2H6v1H5v2H2Z"/>
+    <path fill="#bec3ee" d="M6 25h1v1H6ZM9 22h1v1H9ZM11 20h1v1h-1ZM13 18h1v1h-1Z"/>
+    <path fill="#aaa0ea" d="M2 27h3v3H2Z"/><path fill="#ffffff" d="M2 28h2v2H2Z"/>
+  </g>
+  <g id="Fork">
+    <path fill="#141027" d="M10 13h3v-2h-1V8h4V6h4V5h3V4h2V3h2V2h2V1h2v4h-1v3h-2v3h-2v3h-2v2h1v3h-4v2h-3v2h-4v-3h-1v-2h-3Z"/>
+    <path fill="#443277" d="M11 14h4v-2h2V9h-4V9h3V7h5V6h3V5h2V4h2V3h2v3h-2v4h-2v3h-2v2h-3v1h3v2h-4v2h-3v2h-2v-4h-2v-1h-2Z"/>
+    <path fill="#9696cf" d="M13 8h4V7h5v1h-2v2h-3v1h-2V9h-2ZM11 14h4v-2h2v2h-2v1h-4ZM16 18h2v1h-1v2h-1ZM21 16h3v2h-3Z"/>
+    <path fill="#d6e4ff" d="M11 14h3v1h-3ZM17 7h3v1h-3ZM21 16h2v1h-2Z"/>
+  </g>
+  <g id="Arc">
+    <path fill="#8135cc" d="M15 15h2v-3h2v-2h2V8h3V6h2V5h2V3h2v3h-2v3h-3v2h-1v2h-3v3h-2v2h-4Z"/>
+    <path fill="#cb79ff" d="M14 15h3v-2h2v-3h3V8h3V6h2V4h2V3h1v2h-2v2h-2v2h-3v3h-3v2h-1v2h-3v2h-2Z"/>
+    <path fill="#f3daff" d="M14 16h2v-2h2v-2h2v-2h2V9h2v1h-1v1h-2v2h-2v2h-2v1h-1v1h-2ZM25 6h2v1h-2ZM28 3h2v1h-2Z"/>
+  </g>
+  <g id="Lightning">
+    <path fill="#ad68fa" d="M6 12h2V9h2v3H9v2H7v2H4v-1h2ZM18 24h4v-2h2v-1h4v-2h1v3h-3v1h-2v2h-4v2h-3v-1h1ZM12 4h3v1h-3ZM28 13h2v2h-2Z"/>
+    <path fill="#f7eaff" d="M7 12h1v2H7ZM21 24h3v1h-3ZM25 21h2v1h-2ZM28 13h1v1h-1Z"/>
+  </g>
+</svg>

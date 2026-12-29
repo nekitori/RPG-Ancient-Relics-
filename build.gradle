@@ -1,0 +1,42 @@
+plugins {
+    id 'fabric-loom' version '1.11.8'
+}
+
+group = 'dev.ancientrelics'
+version = '0.2.0'
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        ancient_relics {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
+}
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'ancient_relics_test'
+        enableClientGameTests = false
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+    }
+}

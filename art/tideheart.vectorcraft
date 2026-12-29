@@ -1,0 +1,4037 @@
+{
+  "format": "vectorcraft",
+  "version": 5,
+  "generator": "VectorCraft 0.27.0",
+  "pdfCompatible": true,
+  "preview": {
+    "mime": "image/png",
+    "data": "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"
+  },
+  "pdf": {
+    "mime": "application/pdf",
+    "data": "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LjAvdC9wZy8iICB4bWxuczpwZGY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8iID48ZGM6dGl0bGU+PHJkZjpBbHQ+PHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij5UaWRlaGVhcnQ8L3JkZjpsaT48L3JkZjpBbHQ+PC9kYzp0aXRsZT48eG1wOkNyZWF0b3JUb29sPlZlY3RvckNyYWZ0PC94bXA6Q3JlYXRvclRvb2w+PHBkZjpQcm9kdWNlcj5WZWN0b3JDcmFmdDwvcGRmOlByb2R1Y2VyPjxkYzpsYW5ndWFnZT48cmRmOkJhZz48cmRmOmxpPmVuLVVTPC9yZGY6bGk+PC9yZGY6QmFnPjwvZGM6bGFuZ3VhZ2U+PHhtcDpNb2RpZnlEYXRlPjIwMjYtMTItMjlUMjA6NDg6MjYrMDA6MDA8L3htcDpNb2RpZnlEYXRlPjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTI5VDIwOjQ4OjI2KzAwOjAwPC94bXA6Q3JlYXRlRGF0ZT48eG1wVFBnOk5QYWdlcz4xPC94bXBUUGc6TlBhZ2VzPjxkYzpmb3JtYXQ+YXBwbGljYXRpb24vcGRmPC9kYzpmb3JtYXQ+PHhtcE1NOkluc3RhbmNlSUQ+ZUh4WCtmek1kVFdLS3c4OXlKUWxVZz09PC94bXBNTTpJbnN0YW5jZUlEPjx4bXBNTTpEb2N1bWVudElEPmVIeFgrZnpNZFRXS0t3ODl5SlFsVWc9PTwveG1wTU06RG9jdW1lbnRJRD48eG1wTU06UmVuZGl0aW9uQ2xhc3M+ZGVmYXVsdDwveG1wTU06UmVuZGl0aW9uQ2xhc3M+PHBkZjpQREZWZXJzaW9uPjEuNzwvcGRmOlBERlZlcnNpb24+PC9yZGY6RGVzY3JpcHRpb24+PC9yZGY6UkRGPjwveDp4bXBtZXRhPjw/eHBhY2tldCBlbmQ9InIiPz4KZW5kc3RyZWFtCmVuZG9iago3IDAgb2JqCjw8L1ZpZXdlclByZWZlcmVuY2VzPDwvRGlzcGxheURvY1RpdGxlIHRydWU+Pi9UeXBlL0NhdGFsb2cvUGFnZXMgMSAwIFIvTWV0YWRhdGEgNiAwIFIvTGFuZyhlbi1VUyk+PgplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmDQowMDAwMDAwMDE2IDAwMDAwIG4NCjAwMDAwMDAwNjcgMDAwMDAgbg0KMDAwMDAwMDEyMCAwMDAwMCBuDQowMDAwMDAwMjUzIDAwMDAwIG4NCjAwMDAwMDEyMjUgMDAwMDAgbg0KMDAwMDAwMTM2NCAwMDAwMCBuDQowMDAwMDAyNTY3IDAwMDAwIG4NCnRyYWlsZXIKPDwvU2l6ZSA4L1Jvb3QgNyAwIFIvSW5mbyA1IDAgUi9JRFsoZUh4WCtmek1kVFdLS3c4OXlKUWxVZz09KShlSHhYK2Z6TWRUV0tLdzg5eUpRbFVnPT0pXT4+CnN0YXJ0eHJlZgoyNjgyCiUlRU9G"
+  },
+  "document": {
+    "version": 3,
+    "title": "tideheart.svg",
+    "units": "Pixels",
+    "rulers": "artboard",
+    "color_mode": "Rgb",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "Artboard 1",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 32.0,
+          "y1": 32.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 15,
+        "name": "Bronze",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 2,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.0627451,
+                        "g": 0.078431375,
+                        "b": 0.14901961
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            14.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            0.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            3.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            3.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            24.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            24.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            31.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            31.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            26.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            26.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            32.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            32.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            26.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            26.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            1.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            8.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            8.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            3.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            3.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 3,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.5019608,
+                        "g": 0.2509804,
+                        "b": 0.19607843
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            2.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            5.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            5.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            27.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            27.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            27.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            27.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            29.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            16.0,
+                            29.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            16.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            30.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            29.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            29.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            27.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            27.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2.0,
+                            18.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 4,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.80784315,
+                        "g": 0.45490196,
+                        "b": 0.16862746
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            2.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            3.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            5.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            5.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            7.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            25.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            27.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            27.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            29.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            30.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            28.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            26.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            28.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            25.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            23.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            21.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            6.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            19.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            4.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            2.0,
+                            16.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 8,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.78039217,
+                        "b": 0.3372549
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "compound",
+                "children": [
+                  {
+                    "id": 5,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.78039217,
+                              "b": 0.3372549
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  2.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  5.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  5.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  7.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  7.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  9.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  9.0,
+                                  19.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  12.0,
+                                  19.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  12.0,
+                                  21.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  10.0,
+                                  21.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  10.0,
+                                  20.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  8.0,
+                                  20.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  8.0,
+                                  18.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  6.0,
+                                  18.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  6.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  4.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  4.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  2.0,
+                                  14.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 6,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.78039217,
+                              "b": 0.3372549
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  30.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  29.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  29.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  25.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  25.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  23.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  23.0,
+                                  19.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  20.0,
+                                  19.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  20.0,
+                                  21.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  22.0,
+                                  21.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  22.0,
+                                  20.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  24.0,
+                                  20.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  24.0,
+                                  18.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  26.0,
+                                  18.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  26.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  28.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  28.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  30.0,
+                                  14.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 7,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.78039217,
+                              "b": 0.3372549
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  14.0,
+                                  22.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  18.0,
+                                  22.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  18.0,
+                                  25.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  17.0,
+                                  25.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  17.0,
+                                  27.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  27.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  25.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  14.0,
+                                  25.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "rule": "NonZero"
+              }
+            },
+            {
+              "id": 14,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.94509804,
+                        "b": 0.654902
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "compound",
+                "children": [
+                  {
+                    "id": 9,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.654902
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  2.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  5.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  5.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  3.0,
+                                  12.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  2.0,
+                                  12.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 10,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.654902
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  5.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  7.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  7.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  5.0,
+                                  16.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 11,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.654902
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  25.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  25.0,
+                                  16.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 12,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.654902
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  29.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  30.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  30.0,
+                                  12.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  29.0,
+                                  12.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  29.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  13.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  27.0,
+                                  11.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  29.0,
+                                  11.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 13,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.654902
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  15.0,
+                                  23.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  17.0,
+                                  23.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  17.0,
+                                  25.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  25.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "rule": "NonZero"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 23,
+        "name": "Ocean",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 1
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 16,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.023529412,
+                        "g": 0.1882353,
+                        "b": 0.28235295
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            1.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            1.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            4.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            4.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            24.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            24.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            22.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            10.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            8.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            8.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            13.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            4.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            4.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 17,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.0,
+                        "g": 0.38039216,
+                        "b": 0.6039216
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            23.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            20.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            9.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            5.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 18,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.019607844,
+                        "g": 0.67058825,
+                        "b": 0.7058824
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            21.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            22.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            17.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            17.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            5.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            5.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 19,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.1882353,
+                        "g": 0.91764706,
+                        "b": 0.827451
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            2.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            6.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            16.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            16.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            11.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            7.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            7.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 22,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.5529412,
+                        "g": 1.0,
+                        "b": 0.87058824
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "compound",
+                "children": [
+                  {
+                    "id": 20,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 0.5529412,
+                              "g": 1.0,
+                              "b": 0.87058824
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  15.0,
+                                  3.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  16.0,
+                                  3.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  16.0,
+                                  7.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  7.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  13.0,
+                                  9.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  13.0,
+                                  12.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  11.0,
+                                  12.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  11.0,
+                                  10.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  12.0,
+                                  10.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  12.0,
+                                  8.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  13.0,
+                                  8.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  13.0,
+                                  6.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  15.0,
+                                  6.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "id": 21,
+                    "appearance": {
+                      "items": [
+                        {
+                          "kind": "fill",
+                          "paint": {
+                            "type": "solid",
+                            "color": {
+                              "model": "rgb",
+                              "r": 0.5529412,
+                              "g": 1.0,
+                              "b": 0.87058824
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "kind": {
+                      "type": "path",
+                      "path": {
+                        "subpaths": [
+                          {
+                            "anchors": [
+                              {
+                                "p": [
+                                  17.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  19.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  19.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  21.0,
+                                  14.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  21.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  19.0,
+                                  16.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  19.0,
+                                  18.0
+                                ]
+                              },
+                              {
+                                "p": [
+                                  17.0,
+                                  18.0
+                                ]
+                              }
+                            ],
+                            "closed": true
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "rule": "NonZero"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 27,
+        "name": "Heart",
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 2
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 24,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.0627451,
+                        "g": 0.27450982,
+                        "b": 0.4509804
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            8.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            18.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            10.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 25,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.2784314,
+                        "g": 1.0,
+                        "b": 0.92941177
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            9.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            20.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            18.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            17.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            17.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            15.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            12.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            14.0,
+                            11.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            11.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": 26,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9529412,
+                        "g": 1.0,
+                        "b": 0.9490196
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            15.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            10.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            19.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            17.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            16.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            14.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            13.0,
+                            12.0
+                          ]
+                        },
+                        {
+                          "p": [
+                            15.0,
+                            12.0
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.10980392,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.94509804,
+            "g": 0.3529412,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.96862745,
+            "g": 0.5764706,
+            "b": 0.11764706
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9843137,
+            "g": 0.6901961,
+            "b": 0.23137255
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9882353,
+            "g": 0.93333334,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.8509804,
+            "g": 0.8784314,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.7764706,
+            "b": 0.24705882
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.22352941,
+            "g": 0.70980394,
+            "b": 0.2901961
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.57254905,
+            "b": 0.27058825
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.40784314,
+            "b": 0.21568628
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.13333334,
+            "g": 0.70980394,
+            "b": 0.4509804
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.6627451,
+            "b": 0.6156863
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.16078432,
+            "g": 0.67058825,
+            "b": 0.8862745
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.44313726,
+            "b": 0.7372549
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.18039216,
+            "g": 0.19215687,
+            "b": 0.57254905
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.105882354,
+            "g": 0.078431375,
+            "b": 0.39215687
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4,
+            "g": 0.1764706,
+            "b": 0.5686275
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.5764706,
+            "g": 0.15294118,
+            "b": 0.56078434
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.61960787,
+            "g": 0.0,
+            "b": 0.3647059
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.83137256,
+            "g": 0.078431375,
+            "b": 0.3529412
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.11764706,
+            "b": 0.4745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.78039217,
+            "g": 0.69803923,
+            "b": 0.6
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6,
+            "g": 0.5254902,
+            "b": 0.45882353
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4509804,
+            "g": 0.3882353,
+            "b": 0.34117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3254902,
+            "g": 0.2784314,
+            "b": 0.25490198
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.7764706,
+            "g": 0.6117647,
+            "b": 0.42745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6509804,
+            "g": 0.4862745,
+            "b": 0.32156864
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.38431373,
+            "b": 0.22352941
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.45882353,
+            "g": 0.29803923,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3764706,
+            "g": 0.21960784,
+            "b": 0.07450981
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.83137256,
+                  "g": 0.078431375,
+                  "b": 0.3529412
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.16078432,
+                  "g": 0.67058825,
+                  "b": 0.8862745
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.18039216,
+                  "g": 0.19215687,
+                  "b": 0.57254905
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.11372549,
+                "b": 0.14509805
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.0,
+                "g": 0.9019608,
+                "b": 0.4627451
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.16078432,
+                "g": 0.4745098,
+                "b": 1.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.8352941,
+                "g": 0.0,
+                "b": 0.9764706
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 72.0,
+    "images": {},
+    "next_id": 28,
+    "metadata": {
+      "title": "Tideheart",
+      "author": "",
+      "authorTitle": "",
+      "description": "",
+      "keywords": [],
+      "rating": 0,
+      "copyrightStatus": "unknown",
+      "copyrightNotice": "",
+      "copyrightUrl": "",
+      "created": null,
+      "modified": null
+    }
+  },
+  "images": {}
+}

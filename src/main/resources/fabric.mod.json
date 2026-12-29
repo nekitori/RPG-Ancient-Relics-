@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "ancient_relics",
+  "version": "${version}",
+  "name": "Ancient Relics",
+  "description": "Master three relic weapons, choose a path and turn the Tide Sentinel's own attack against it.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.ancientrelics.AncientRelics"],
+    "client": ["dev.ancientrelics.AncientRelicsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.116.19",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

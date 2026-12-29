@@ -1,0 +1,18 @@
+{
+  "parry": {
+    "subtitle": "subtitles.ancient_relics.parry",
+    "sounds": ["ancient_relics:parry"]
+  },
+  "rush": {
+    "subtitle": "subtitles.ancient_relics.rush",
+    "sounds": ["ancient_relics:rush"]
+  },
+  "geyser": {
+    "subtitle": "subtitles.ancient_relics.geyser",
+    "sounds": ["ancient_relics:geyser"]
+  },
+  "shatter": {
+    "subtitle": "subtitles.ancient_relics.shatter",
+    "sounds": ["ancient_relics:shatter"]
+  }
+}

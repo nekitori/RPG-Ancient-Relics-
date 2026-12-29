@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" shape-rendering="crispEdges">
+  <title>Alloy · iron, gold, sea, flame, storm, moon, leather, garnet</title>
+  <g transform="translate(0 0)">
+    <path fill="#0c1424" d="M0 0h16v16h-16Z"/>
+    <path fill="#152035" d="M16 0h16v16h-16Z"/>
+    <path fill="#1e3047" d="M32 0h16v16h-16Z"/>
+    <path fill="#2d4258" d="M48 0h16v16h-16Z"/>
+    <path fill="#42586d" d="M64 0h16v16h-16Z"/>
+    <path fill="#5d7283" d="M80 0h16v16h-16Z"/>
+    <path fill="#7896a3" d="M96 0h16v16h-16Z"/>
+    <path fill="#9fbbbd" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 16)">
+    <path fill="#442331" d="M0 0h16v16h-16Z"/>
+    <path fill="#783630" d="M16 0h16v16h-16Z"/>
+    <path fill="#9c4a25" d="M32 0h16v16h-16Z"/>
+    <path fill="#c8782b" d="M48 0h16v16h-16Z"/>
+    <path fill="#e79c37" d="M64 0h16v16h-16Z"/>
+    <path fill="#fec757" d="M80 0h16v16h-16Z"/>
+    <path fill="#ffe088" d="M96 0h16v16h-16Z"/>
+    <path fill="#fff6c8" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 32)">
+    <path fill="#082b45" d="M0 0h16v16h-16Z"/>
+    <path fill="#064761" d="M16 0h16v16h-16Z"/>
+    <path fill="#046487" d="M32 0h16v16h-16Z"/>
+    <path fill="#038ca0" d="M48 0h16v16h-16Z"/>
+    <path fill="#04bbbd" d="M64 0h16v16h-16Z"/>
+    <path fill="#1ce5cb" d="M80 0h16v16h-16Z"/>
+    <path fill="#7affde" d="M96 0h16v16h-16Z"/>
+    <path fill="#ecfff7" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 48)">
+    <path fill="#310e23" d="M0 0h16v16h-16Z"/>
+    <path fill="#620f24" d="M16 0h16v16h-16Z"/>
+    <path fill="#942028" d="M32 0h16v16h-16Z"/>
+    <path fill="#df311e" d="M48 0h16v16h-16Z"/>
+    <path fill="#ff5519" d="M64 0h16v16h-16Z"/>
+    <path fill="#ff9125" d="M80 0h16v16h-16Z"/>
+    <path fill="#ffd34b" d="M96 0h16v16h-16Z"/>
+    <path fill="#fff8ac" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 64)">
+    <path fill="#261640" d="M0 0h16v16h-16Z"/>
+    <path fill="#412469" d="M16 0h16v16h-16Z"/>
+    <path fill="#5e3596" d="M32 0h16v16h-16Z"/>
+    <path fill="#8247d7" d="M48 0h16v16h-16Z"/>
+    <path fill="#aa5aff" d="M64 0h16v16h-16Z"/>
+    <path fill="#d18eff" d="M80 0h16v16h-16Z"/>
+    <path fill="#ecc4fe" d="M96 0h16v16h-16Z"/>
+    <path fill="#fdfaff" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 80)">
+    <path fill="#26223b" d="M0 0h16v16h-16Z"/>
+    <path fill="#403353" d="M16 0h16v16h-16Z"/>
+    <path fill="#56557f" d="M32 0h16v16h-16Z"/>
+    <path fill="#706f9c" d="M48 0h16v16h-16Z"/>
+    <path fill="#9696c3" d="M64 0h16v16h-16Z"/>
+    <path fill="#bebee2" d="M80 0h16v16h-16Z"/>
+    <path fill="#d8e4f9" d="M96 0h16v16h-16Z"/>
+    <path fill="#f8fcff" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 96)">
+    <path fill="#1b121f" d="M0 0h16v16h-16Z"/>
+    <path fill="#392437" d="M16 0h16v16h-16Z"/>
+    <path fill="#4f2c37" d="M32 0h16v16h-16Z"/>
+    <path fill="#674036" d="M48 0h16v16h-16Z"/>
+    <path fill="#895448" d="M64 0h16v16h-16Z"/>
+    <path fill="#ac7056" d="M80 0h16v16h-16Z"/>
+    <path fill="#ca9068" d="M96 0h16v16h-16Z"/>
+    <path fill="#fbd29b" d="M112 0h16v16h-16Z"/>
+  </g>
+  <g transform="translate(0 112)">
+    <path fill="#1a1025" d="M0 0h16v16h-16Z"/>
+    <path fill="#361731" d="M16 0h16v16h-16Z"/>
+    <path fill="#52213c" d="M32 0h16v16h-16Z"/>
+    <path fill="#7a2c45" d="M48 0h16v16h-16Z"/>
+    <path fill="#913753" d="M64 0h16v16h-16Z"/>
+    <path fill="#b34d66" d="M80 0h16v16h-16Z"/>
+    <path fill="#db6381" d="M96 0h16v16h-16Z"/>
+    <path fill="#fda8ac" d="M112 0h16v16h-16Z"/>
+  </g>
+</svg>

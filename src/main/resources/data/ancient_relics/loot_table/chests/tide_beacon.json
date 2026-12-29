@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ancient_relics:tideheart"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{\"translate\":\"beacon.ancient_relics.note\",\"color\":\"dark_aqua\"}",
+                "minecraft:written_book_content": {
+                  "title": "Ancient Relics",
+                  "author": "Aster",
+                  "resolved": true,
+                  "pages": [
+                    "[{\"translate\":\"beacon.ancient_relics.note\",\"bold\":true,\"color\":\"dark_aqua\"},\"\\n\\n\",{\"translate\":\"beacon.ancient_relics.hint\",\"with\":[{\"keybind\":\"key.ancient_relics.abilities\"}]}]",
+                    "{\"translate\":\"beacon.ancient_relics.secret\"}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

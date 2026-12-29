@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ancient_relics_test",
+  "version": "1.0.0",
+  "name": "Ancient Relics Game Tests",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": [
+      "dev.ancientrelics.TideheartGameTest",
+      "dev.ancientrelics.RelicGameTest",
+      "dev.ancientrelics.SentinelGameTest",
+      "dev.ancientrelics.BeaconGameTest"
+    ]
+  }
+}

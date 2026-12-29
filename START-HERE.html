@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ancient Relics · Field guide</title>
+<link rel="icon" href="src/main/resources/assets/ancient_relics/textures/item/tideheart.png">
+<style>
+:root{--ink:#112f36;--muted:#425d60;--paper:#f7f5ec;--navy:#081c28;--sea:#00645e;--gold:#ffcf77;--mint:#71ead6;--rule:#c9d1c9;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 "Segoe UI",sans-serif}
+button,a{font:inherit;cursor:pointer}
+a{color:var(--sea);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+button{color:inherit}
+:focus-visible{outline:3px solid #ef8249;outline-offset:4px}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.043em;font-weight:600;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(34px,4vw,47px)}
+h3{font-size:20px;line-height:1.3}
+.wrap{width:min(1120px,90%);margin-inline:auto}
+header,footer,.hero{background:var(--navy);color:#fff7e2}
+header{border-bottom:1px solid #29424b}
+header .wrap,footer .wrap,nav,.brand,.call,.version,.line,.num{display:flex;align-items:center}
+header .wrap,footer .wrap{justify-content:space-between;gap:20px}
+header .wrap{min-height:66px}
+header a,footer a{color:inherit;text-decoration:none}
+.brand{font-family:Georgia,serif;font-size:21px;font-weight:bold;gap:11px;white-space:nowrap}
+.pixel{image-rendering:pixelated}
+nav{gap:32px;font-size:15px;font-weight:550;margin-left:auto}
+nav a:hover,footer a:hover{color:var(--mint);text-decoration:underline}
+#language{font:700 14px var(--mono);letter-spacing:.04em;border:1px solid #59707a;background:none;padding:7px 11px;color:#e3eee9}
+#language:hover,.copy:hover{background:#1b4852}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.scene{position:absolute;height:100%;aspect-ratio:3;right:max(0px,(100% - 1400px)/2);top:0;z-index:-2;mask-image:linear-gradient(to left,transparent,#000 6%)}
+.scene>img:first-child{width:100%;height:100%;display:block}
+.scene .relic{position:absolute;top:45.5%;left:75%;width:10%;translate:-50% -50%;filter:drop-shadow(0 0 17px #68ffe975);animation:drift 5s ease-in-out infinite}
+@keyframes drift{50%{transform:translateY(-5px)}}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#081c28 2%,#081c28db 25%,#081c2855 56%,transparent 73%)}
+.headline{min-height:clamp(380px,33vw,456px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:42px 0}
+.version,.num,.label{font:700 14px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.09em}
+.version{gap:13px;color:var(--mint)}
+.version:before,.num:before{content:"";width:9px;height:9px;background:currentColor;box-shadow:0 0 0 3px #68ffdd22;transform:rotate(45deg);margin:0 3px}
+h1{font-size:clamp(56px,6.6vw,90px);color:#fff3d3;text-shadow:0 4px #512e1e;margin:13px 0 16px}
+.headline p{color:#e2f0ef;font-size:clamp(18px,1.55vw,21px);line-height:1.42;max-width:min(53%,530px);text-wrap:pretty}
+.call{gap:25px;margin-top:27px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:24px;padding:12px 20px;font-weight:700;line-height:1.3;text-decoration:none;background:var(--gold);color:#19282e;box-shadow:inset 0 2px #ffe4a3,0 4px #9b592d;border:0}
+.cta:hover{background:#ffdf93}
+.cta:disabled{cursor:default;background:#91b6b6;box-shadow:0 4px #31505d}
+.cta:active{translate:0 2px;box-shadow:0 2px #9b592d}
+.alt{color:#fff8df;text-decoration-color:#caa968;text-decoration-thickness:1px}
+.chap{padding:53px 0 56px}
+.chap+.chap{border-top:1px solid var(--rule)}
+.num{color:var(--sea);gap:10px;margin-bottom:12px}
+.intro{display:grid;grid-template-columns:34% 1fr;gap:6%}
+.intro p,.note{margin-top:16px;color:var(--muted);text-wrap:pretty}
+.row{display:grid;grid-template-columns:1fr auto;column-gap:24px;row-gap:5px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.row:first-child{border-top:2px solid var(--ink)}
+.row p{margin:0;color:var(--muted);font-size:16px;grid-column:1/-1}
+.status{align-self:center;color:#08645a;font:700 13px var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.status:before{content:"✓ ";font-weight:bold}
+.optional{color:#76501d}
+.optional:before{content:"+ "}
+details{margin-top:16px}
+summary{cursor:pointer;color:var(--sea);font-weight:650;padding:6px 0}
+summary:hover{text-decoration:underline}
+details p{font-size:16px}
+details a{display:inline-block;margin-top:9px}
+.grid{display:grid;grid-template-columns:1.28fr 1fr;gap:7%;align-items:start;margin-top:32px}
+.arsenal{margin:28px 0 0;padding:18px 0 20px;background:radial-gradient(ellipse at 17% 48%,#134752,transparent 30%),radial-gradient(ellipse at 50% 48%,#512b30,transparent 30%),radial-gradient(ellipse at 83% 48%,#312954,transparent 30%),#101524;color:#f4ebdc;border:1px solid #131c2c;box-shadow:inset 0 0 0 4px #111727,inset 0 0 0 5px #655b5d}
+.arsenal img{display:block;width:100%;height:auto}
+.arsenal figcaption{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:0;margin:13px 0 0}
+.arsenal strong{color:var(--mint);padding:0 6px;font:700 clamp(14px,2.1vw,22px)/1.2 Georgia,serif}
+.arsenal strong:nth-child(2){color:#ffb879}.arsenal strong:nth-child(3){color:#d8b5ff}
+.arsenal small{font:normal clamp(13px,1.4vw,16px)/1.4 "Segoe UI",sans-serif;display:block;margin-top:5px;color:#dfdeec}
+.play-side{display:grid;gap:22px;max-width:520px;justify-self:center}
+.shot{display:block;text-decoration:none;color:var(--sea);font-size:15px;font-weight:600}
+.shot img{display:block;width:100%;height:auto;margin-bottom:8px;outline:1px solid #173246}
+.shot:hover span{text-decoration:underline}
+details .grid,.cues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:12px}
+.cues{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));font-size:15px;font-weight:600}
+.cues audio{display:block;width:100%;height:38px;margin-top:7px}
+@media(max-width:600px){.arsenal small{display:none}.arsenal strong{overflow-wrap:anywhere}.arsenal{margin-top:22px;padding:12px 0 14px}.arsenal figcaption{margin-top:8px}}
+.steps{padding:0;list-style:none;counter-reset:steps}
+.steps li{counter-increment:steps;position:relative;padding-left:44px}
+.steps li+li{margin-top:24px}
+.steps li:before{content:counter(steps);position:absolute;left:0;top:0;border:1px solid #8aaca3;font:700 16px/28px var(--mono);width:28px;text-align:center;color:var(--sea)}
+.steps p{color:var(--muted);margin:6px 0 13px}
+code,kbd{font-family:var(--mono)}
+kbd{font-size:15px;border:1px solid #94aba9;border-bottom-width:3px;padding:1px 5px}
+.line{background:#102e37;justify-content:space-between;padding:8px 10px 8px 15px;gap:8px;color:#b9fae8;margin:7px 0}
+.line code{font-size:15px;overflow-wrap:anywhere;white-space:pre-wrap;user-select:all;line-height:1.45}
+.copy{display:grid;place-items:center;background:transparent;border:1px solid #648382;color:#f5fcf4;min-height:36px;min-width:40px;padding:4px 9px;font-size:14px;flex-shrink:0}
+.demo{background:#092330;color:#ecfff8;padding:26px 30px 27px;text-align:center;position:relative;box-shadow:inset 0 0 0 2px #a88b4c,inset 0 0 0 7px #092330,inset 0 0 0 8px #46605a}
+.demo .label{font-size:13px;letter-spacing:.13em;color:#a6c8c8}
+.demo img{display:block;margin:20px auto 10px;filter:drop-shadow(0 0 16px #2effe35c)}
+.demo h3{font:bold 26px Georgia,serif;color:#ffdb8d}
+#rank{margin-top:6px}
+#progress{color:#a7e8e4;font:15px var(--mono);margin-top:12px}
+.meter{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:9px auto 19px;max-width:268px}
+.meter i{background:#385561;height:10px}
+.meter i.hit{background:#ce8bff;box-shadow:inset 0 2px #eaafff,inset 0 -2px #9344c8}
+.demo .cta{font-size:16px}
+#reset{border:0;background:transparent;color:#b9d8d9;text-decoration:underline;text-underline-offset:4px;padding:12px 10px;font-size:15px}
+.demo .note{font-size:15px;line-height:1.45;color:#bfd6d8}
+.lockup{background:#e2ede6;border-left:4px solid #147e73;padding:15px 20px;margin-top:26px;color:#24484c}
+.art{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:32px}
+.art h3{margin:16px 0 8px}
+.art p{color:var(--muted);font-size:16px}
+.art a{display:inline-block;margin-top:14px;font-weight:650}
+@media(min-width:851px){.art article{display:grid;grid-template-rows:auto auto 1fr auto;justify-items:start}.preview{width:100%}}
+.preview{display:flex;align-items:center;justify-content:center;gap:15px;min-height:148px;background:#dce7df}
+.preview.gray{background-color:#e4e6dc;background-image:conic-gradient(#d2d7cd 25%,transparent 0 50%,#d2d7cd 0 75%,transparent 0);background-size:22px 22px}
+.preview.dark{background:var(--navy);color:var(--gold);font:700 19px Georgia,serif}
+.preview.dark img{filter:drop-shadow(0 0 10px #43ded24d)}
+.preview figure{margin:0;text-align:center;font:14px var(--mono)}
+.preview figure img{display:block;margin:0 auto 8px}
+.swatches{display:grid;grid-template-columns:repeat(2,20px);gap:5px}
+.swatches i{width:20px;height:20px;background:var(--c)}
+.docs{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;overflow-wrap:anywhere}
+footer .wrap{padding:23px 0;flex-wrap:wrap;font-size:15px}
+footer .wrap span{color:#b4d2d2}
+@media(min-width:1401px){.hero:after{background:linear-gradient(90deg,#081c28 calc(50% - 610px),#081c28bd 43%,transparent 65%,transparent calc(50% + 545px),#081c28 calc(50% + 670px))}}
+@media(max-width:1050px){.scene{right:-75px}.grid{gap:4%}.intro{grid-template-columns:32% auto;gap:5%}.demo{padding:26px 20px}.art{gap:24px}}
+@media(max-width:850px){.scene{right:-132px}.headline p{max-width:57%}.grid,.intro{grid-template-columns:1fr;gap:28px}.art{grid-template-columns:1fr;gap:32px}.art article{display:grid;grid-template-columns:32% 1fr;column-gap:24px}.art h3{margin-top:0}.preview{grid-row:1/4}.chap{padding:38px 0}.demo{max-width:520px;width:100%;justify-self:center}nav{gap:16px}}
+@media(min-width:681px) and (max-width:900px){.hero:after{background:linear-gradient(90deg,#081c28 2%,#081c28d9 35%,#081c28a8 54%,transparent 73%)}}
+@media(max-width:680px){
+body{font-size:16px}.wrap{width:89%}header .wrap{flex-wrap:wrap;gap:8px;padding:13px 0}nav{order:3;flex:0 0 100%;justify-content:space-between;padding:5px 0 1px}
+.hero:after{background:linear-gradient(to bottom,transparent 174px,#081c28ec 225px,#081c28 275px)}
+.scene{height:275px;right:calc(50% - 206px)}.scene .relic{top:43%}
+.headline{padding:213px 0 32px}.headline p{max-width:none;font-size:18px}h1{font-size:clamp(40px,11vw,62px);margin-top:9px}.version,.num{font-size:13px}
+.call{gap:18px;flex-wrap:wrap;margin-top:22px}.cta{gap:12px;padding:12px 15px}
+.row{column-gap:8px}.status{font-size:12px}.row h3{font-size:18px}.steps li{padding-left:0}.steps li:before{position:static;float:left;margin-right:10px;font-size:14px;line-height:23px;width:23px}.steps p{clear:both;margin-top:10px}.art article{display:block}.art h3{margin-top:17px}.line{padding-left:10px}.line code{font-size:14px}.grid,.art{margin-top:23px}.demo{padding:22px 16px}.demo .cta{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene .relic{animation:none}}
+@media print{header,footer,.call,.copy,.demo button,.scene{display:none}.hero,.demo,.line,.headline p,.num,.version,.demo *{background:white!important;color:black!important;text-shadow:none!important;box-shadow:none}.headline{min-height:0;padding:0}.headline p{max-width:none}h1{font-size:38px;text-shadow:none;color:black}.grid,.intro{display:block}.chap{padding:20px 0}.row,.art article,.steps li{break-inside:avoid}.demo{display:none}details>*{display:block!important}}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="pixel" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png" width="32" height="32" alt=""><span data-es="Guía de campo">Field guide</span></a>
+    <nav>
+      <a href="#tools" data-es="Entorno">Tools</a>
+      <a href="#play" data-es="Misiones">Quests</a>
+      <a href="#art" data-es="Arte">Art</a>
+      <a href="#code" data-es="Código">Code</a>
+    </nav>
+    <button id="language" type="button" lang="es" aria-label="Cambiar a español">ES</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="scene" aria-hidden="true"><img src="art/tidal-ruins.svg" alt=""><img src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png" alt="" class="pixel relic"></div>
+  <div class="wrap headline">
+    <div class="version">0.2.0 · Fabric · Java 1.21.1</div>
+    <h1>Ancient Relics</h1>
+    <p data-es="Encontrá el bastón del faro y usá la fuerza del Custodio en su contra para ganar la Lanza de tormenta.">Find the staff in the lighthouse and turn the Sentinel’s power against it to earn Stormspear.</p>
+    <div class="call"><a class="cta" href="#play"><span data-es="Jugar la misión">Play the quest</span><span aria-hidden="true">↓</span></a><a href="#tools" class="alt" data-es="Qué necesitás">What you need</a></div>
+  </div>
+</section>
+<div class="wrap">
+<section class="intro chap" id="tools">
+  <div>
+    <div class="num" data-es="01 · Entorno local">01 · Local setup</div>
+    <h2 data-es="Qué instalar">The essentials</h2>
+    <p data-es="En este PC ya tenés lo necesario para compilar. El primer arranque del cliente necesita internet para descargar los recursos del juego.">This PC has what you need to build. The first client launch needs an internet connection to download game resources.</p>
+    <p data-es="Usá una copia legítima de Minecraft Java. Desde este proyecto no hace falta modificar el launcher ni tus mundos.">Use a licensed copy of Minecraft Java. This development setup doesn't require changing your launcher or existing worlds.</p>
+    <details>
+      <summary data-es="¿Y si cambio de PC?">Moving to another PC?</summary>
+      <p data-es="El JDK portátil no forma parte de Git. Instalá un JDK 21 de 64 bits, configurá JAVA_HOME en la carpeta del JDK y abrí el proyecto completo, incluido gradle/wrapper.">The portable JDK is not in Git. Install a 64-bit JDK 21, set JAVA_HOME to its root folder, then open the full project including gradle/wrapper.</p>
+      <a href="https://adoptium.net/temurin/releases/?version=21" data-es="Descargar Temurin 21 ↗">Get Temurin 21 ↗</a>
+    </details>
+    <details>
+      <summary data-es="¿Ya usás un launcher?">Already using a launcher?</summary>
+      <p data-es="Para jugar fuera del proyecto, usá un perfil de prueba de Java 1.21.1 con Fabric Loader 0.20.1. Poné Fabric API 0.116.19 para 1.21.1 y solo ancient-relics-0.2.0.jar de build/libs en la carpeta mods. No cargues dos versiones del mod a la vez.">Outside the project, use a separate Java 1.21.1 profile with Fabric Loader 0.20.1. Put Fabric API 0.116.19 for 1.21.1 and only ancient-relics-0.2.0.jar from build/libs into its mods folder. Don't load two versions of the mod together.</p>
+      <a href="https://fabricmc.net/use/installer/" data-es="Instalador de Fabric ↗">Fabric installer ↗</a>
+    </details>
+  </div>
+  <div>
+    <div class="row"><h3>Temurin JDK 21</h3><span class="status" data-es="Local">Local</span><p data-es="Incluye Java y el compilador javac. Play.cmd usa .tools\jdk-21 sin cambiar tu PATH.">Includes Java and the javac compiler. Play.cmd uses .tools\jdk-21 without changing your PATH.</p></div>
+    <div class="row"><h3>Gradle Wrapper 8.14.3</h3><span class="status" data-es="Incluido">Included</span><p data-es="Compila, ejecuta las pruebas y genera el JAR. No instales Gradle aparte.">Compiles, runs tests and packages the JAR. No system-wide Gradle installation needed.</p></div>
+    <div class="row"><h3>Fabric + Yarn</h3><span class="status" data-es="Configurado">Configured</span><p data-es="Loom prepara Minecraft 1.21.1. Gradle resuelve Fabric Loader 0.20.1 y Fabric API 0.116.19. Yarn da nombres legibles al código del juego.">Loom sets up Minecraft 1.21.1. Gradle resolves Fabric Loader 0.20.1 and Fabric API 0.116.19. Yarn gives game code readable names.</p></div>
+    <div class="row"><h3>Devin / VS Code</h3><span class="status" data-es="Disponibles">Available</span><p data-es="Abrí la carpeta que contiene build.gradle. Podés editar en Devin y ejecutar los comandos en su terminal o en PowerShell.">Open the folder containing build.gradle. Edit in Devin and run commands in the terminal or PowerShell.</p></div>
+    <div class="row"><h3>IntelliJ IDEA</h3><span class="status optional" data-es="Opcional">Optional</span><p data-es="Vale la pena si querés depurar con puntos de interrupción o explorar clases de Minecraft. No hace falta para jugar ni compilar.">Useful for breakpoints and exploring Minecraft classes. Not required to play or compile.</p></div>
+  </div>
+</section>
+<section class="chap" id="play">
+  <div class="num" data-es="02 · Misiones de reliquias">02 · Relic quests</div>
+  <h2 data-es="El último faro">The Last Beacon</h2>
+  <p class="note" data-es="Podés empezar explorando una costa o con el atajo de la demo. Pulsá R para consultar la misión y F5 para ver tu arma en tercera persona. El menú no pausa el juego.">Explore a coastline or jump straight into the demo. Press R to check your quest and F5 to see your weapon in third person. The menu doesn’t pause the game.</p>
+  <figure class="arsenal">
+    <img src="art/weapons/arsenal.svg" alt="" width="840" height="270">
+    <figcaption>
+      <strong><span data-es="Bastón de marea">Tideheart Staff</span><small data-es="Empuje y reflejo">Knockback &amp; reflection</small></strong>
+      <strong><span data-es="Hoja de ceniza">Emberblade</span><small data-es="Círculo de brasas">Ember Ring</small></strong>
+      <strong><span data-es="Lanza de tormenta">Stormspear</span><small data-es="Arco eléctrico">Chain Lightning</small></strong>
+    </figcaption>
+  </figure>
+  <div class="grid">
+    <ol class="steps">
+      <li><h3 data-es="Abrí Play.cmd">Open Play.cmd</h3>
+        <p data-es="Doble clic en la carpeta del proyecto o ejecutá este comando en PowerShell. Para probar rápido, creá un mundo plano en Creativo con dificultad Normal y comandos activados.">Double-click the file in the project folder or run this in PowerShell. For a quick test, create a flat Creative world on Normal with commands enabled.</p>
+        <div class="line"><code>.\Play.cmd</code></div>
+      </li>
+      <li><h3 data-es="Bastón: faro o atajo con R">Staff: lighthouse or R shortcut</h3>
+        <p data-es="Buscá el cofre del faro en una costa nueva de un mundo normal. ¿Mundo plano o demo rápida? Pulsá R con las manos vacías para recibir el bastón gratis. Dejá un hueco libre. Si ya tenías el Corazón de marea, equipalo: ahora es el bastón y conserva su nivel.">Look for a lighthouse chest on a fresh coastline in a Default world. Flat world or quick demo? Press R with empty hands to claim a free staff. Leave one slot open. Already have a Tideheart? Equip it. It is now the staff and keeps its level.</p>
+      </li>
+      <li><h3 data-es="Tres pulsos para ganar la espada">Three pulses for the blade</h3>
+        <p data-es="Invocá un monstruo desde el chat. Equipá el bastón y hacé clic derecho al aire a cuatro bloques o menos. Seguilo después del empuje y repetí cuando veas «Listo».">Summon a monster in chat. Equip the staff and right-click the air within four blocks. Follow the monster after each push and repeat when you see “Ready”.</p>
+        <div class="line"><code>/summon minecraft:husk ~2 ~ ~</code></div>
+      </li>
+      <li><h3 data-es="Dos círculos para despertar al jefe">Two rings to awaken the boss</h3>
+        <p data-es="Usá el clic derecho con la Hoja de ceniza a tres bloques o menos. Acertá dos veces con la habilidad, no con ataques normales. Invocá otro monstruo si lo necesitás.">Right-click with Emberblade within three blocks of a monster. Hit twice with the ability, not melee attacks. Summon another monster if needed.</p>
+      </li>
+      <li><h3 data-es="Desafiá al Custodio de la Marea">Challenge the Tide Sentinel</h3>
+        <p data-es="Tené el bastón y la espada en ranuras contiguas. Con el bastón, mirá hacia ocho bloques despejados y elegí R → Invocar al Custodio. Tenés dos minutos y medio para vencerlo. Si te alejás más de 24 bloques, el duelo termina.">Keep the staff and blade in adjacent hotbar slots. Hold the staff, face eight blocks of open space and select R → Call Sentinel. You have two and a half minutes to win. Move more than 24 blocks away and the duel ends.</p>
+        <p data-es="Cristal dorado: clic derecho con el bastón para devolver el orbe. Grietas de brasa: salí de costado. Espuma violeta: corré a tierra firme antes de que estalle el géiser. A media vida el Custodio acelera y puede marcar dos zonas.">Golden crystal: right-click with the staff to return an orb. Fiery cracks: sidestep the rush. Violet foam: reach clear ground before the geyser erupts. At half health the Sentinel speeds up and can mark two zones.</p>
+      </li>
+      <li><h3 data-es="Rompé la guardia y contraatacá">Break its guard and counterattack</h3>
+        <p data-es="Tras devolver un orbe o al terminar una embestida, acercate y golpeá el núcleo con la espada usando clic izquierdo. Volvé al bastón cuando cargue el siguiente orbe. La primera victoria te da la Lanza de tormenta.">After a reflected orb lands or a rush ends, close in and left-click the core with the blade. Switch back to the staff when the next orb starts charging. The first victory earns Stormspear.</p>
+      </li>
+    </ol>
+    <div class="play-side">
+    <aside class="demo">
+      <div class="label" data-es="Simulador · fuera del juego">Simulator · outside the game</div>
+      <img class="pixel" alt="" width="96" height="96" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png">
+      <h3 data-es="Bastón de marea">Tideheart Staff</h3>
+      <div aria-live="polite" aria-atomic="true"><p id="rank"></p><p id="progress"></p></div>
+      <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <button class="cta" id="cast" type="button" data-es="Simular acierto">Simulate hit</button>
+      <button id="reset" type="button" data-es="Reiniciar">Reset</button>
+      <p class="note" data-es="El bastón sube de nivel a los 3 y 8 aciertos. La barra del juego marca el próximo nivel. Esta simulación muestra los ocho puntos totales y no modifica tu partida.">Level up at 3 and 8 hits. Your in-game bar tracks the next level. This preview shows all eight points and does not change your save.</p>
+    </aside>
+    <a class="shot" href="art/playtest/reflect.png"><img src="art/playtest/reflect.png" width="1176" height="704" alt=""><span data-es="Ver el aviso dorado en el duelo →">See the golden cue in combat →</span></a>
+    <a class="shot" href="art/playtest/lighthouse.png"><img src="art/playtest/lighthouse.png" width="1176" height="704" alt=""><span data-es="Faro de la Marea · Semilla 4507 →">Tide Beacon · Seed 4507 →</span></a>
+    </div>
+  </div>
+  <details id="coast">
+    <summary data-es="Cómo encontrar el Faro de la Marea">How to find the Tide Beacon</summary>
+    <p data-es="Explorá playas, playas nevadas y costas rocosas en terreno sin generar. En un mundo de tipo Predeterminado con semilla 4507 y estructuras activadas, encontramos el faro cerca de X −528, Z −224. Entrá por el arco: el cofre en −534, 66, −229 contiene un bastón y un diario. No necesitás invocar al jefe ahí mismo.">Explore beaches, snowy beaches and stony shores in new terrain. In a Default world with seed 4507 and structures enabled, we found the beacon near X −528, Z −224. Walk through the arch: the chest at −534, 66, −229 contains a staff and a journal. You can summon the boss somewhere else.</p>
+    <p class="note" data-es="En otra semilla, con comandos activados, buscá la estructura más cercana:">On another seed, with commands enabled, find the nearest structure:</p>
+    <div class="line"><code>/locate structure ancient_relics:tide_beacon</code></div>
+    <div class="docs"><a href="art/playtest/dusk.png" data-es="Faro al atardecer →">Beacon at dusk →</a><a href="art/playtest/chest.png" data-es="Dentro del faro →">Inside the beacon →</a></div>
+  </details>
+  <details>
+    <summary data-es="Cómo leer la barra y elegir una senda">How to read the HUD and choose a path</summary>
+    <p data-es="Arriba a la izquierda, la barra violeta es el progreso del arma. La de abajo es la recarga compartida. En nivel 2, abrí R y elegí una senda permanente por arma. Potencia mejora el empuje o el daño y sube de 5 a 7 el daño de cada orbe devuelto. Ritmo baja la recarga normal de tres a dos segundos.">At top left, purple segments show weapon progress. The lower bar tracks shared cooldown. At level 2, press R to pick a permanent path per weapon. Power adds knockback or damage and raises reflected damage from 5 to 7. Tempo cuts the default cooldown from three seconds to two.</p>
+    <div class="docs">
+    <a href="art/playtest/hud.png" data-es="Ver el HUD →">See the HUD →</a>
+    <a href="art/playtest/guardian.png" data-es="Ver al Custodio →">Meet the Sentinel →</a>
+    <a href="art/playtest/paths.png" data-es="Ver el menú de sendas →">View the path menu →</a>
+    </div>
+  </details>
+  <details>
+    <summary data-es="Avisos de combate y sonidos del Custodio">Reading the Sentinel’s attacks</summary>
+    <div class="grid">
+      <a class="shot" href="art/playtest/embers.png"><img src="art/playtest/embers.png" width="1176" height="704" alt=""><span data-es="Embestida · Esquivá hacia un costado →">Rush · Step to the side →</span></a>
+      <a class="shot" href="art/playtest/foam.png"><img src="art/playtest/foam.png" width="1176" height="704" alt=""><span data-es="Géiser · Salí de la espuma →">Geyser · Get clear of the foam →</span></a>
+    </div>
+    <p class="note" data-es="Escuchá los cuatro efectos de Codex Sound. En fase II, fijate también en el suelo a tu lado: puede salir otro géiser.">Listen to the four Codex Sound effects. In phase II, check the ground beside you: a second geyser can appear.</p>
+    <div class="cues">
+      <div><span id="cue-parry" data-es="Devolución">Parry</span><audio controls preload="none" aria-labelledby="cue-parry" src="src/main/resources/assets/ancient_relics/sounds/parry.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/parry.ogg">OGG</a></audio></div>
+      <div><span id="cue-rush" data-es="Embestida">Rush</span><audio controls preload="none" aria-labelledby="cue-rush" src="src/main/resources/assets/ancient_relics/sounds/rush.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/rush.ogg">OGG</a></audio></div>
+      <div><span id="cue-geyser" data-es="Géiser">Geyser</span><audio controls preload="none" aria-labelledby="cue-geyser" src="src/main/resources/assets/ancient_relics/sounds/geyser.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/geyser.ogg">OGG</a></audio></div>
+      <div><span id="cue-shatter" data-es="Victoria">Victory</span><audio controls preload="none" aria-labelledby="cue-shatter" src="src/main/resources/assets/ancient_relics/sounds/shatter.ogg"><a href="src/main/resources/assets/ancient_relics/sounds/shatter.ogg">OGG</a></audio></div>
+    </div>
+    <p class="note" data-es="El faro se genera en el mundo. La plataforma de piedra se construyó solo para esta prueba. Las marcas se adaptan al terreno sin cambiar los bloques.">The beacon generates naturally. The stone platform was built for this playtest only. The warnings follow the terrain without changing blocks.</p>
+    <div class="docs">
+      <a href="art/playtest/phase-ii.png" data-es="Ver la fase II →">See phase II →</a>
+      <a href="art/playtest/steps.png" data-es="Brasas sobre escalones →">Embers on steps →</a>
+      <a href="art/playtest/foam-steps.png" data-es="Espuma sobre losas →">Foam on slabs →</a>
+    </div>
+  </details>
+  <details>
+    <summary data-es="¿Perdiste un arma?">Lost a weapon?</summary>
+    <p data-es="La misión sigue al jugador. El nivel y la senda pertenecen al objeto. Abrí R sin reliquia equipada para ver la receta del bastón. Si perdiste una espada o lanza ya desbloqueada, dejá un hueco libre y llevá un diamante para forjar otra de nivel 1.">Quest progress belongs to the player. Level and path belong to the item. Press R without an equipped relic to see the staff recipe. Lost an unlocked blade or spear? Leave a slot free and bring a diamond to forge a level 1 replacement.</p>
+  </details>
+  <details>
+    <summary data-es="Si el pulso no funciona">If the pulse isn't working</summary>
+    <p data-es="Cerrá el chat, revisá que R esté libre en Controles y comprobá que no estés en Pacífico. Necesitás un monstruo visible, sin paredes de por medio, a cuatro bloques o menos al empezar. La resistencia al empuje puede limitar el movimiento.">Close chat, check for an R key conflict in Controls, and make sure difficulty isn't Peaceful. Start within four blocks of a visible monster, with no wall in the way. Knockback resistance can limit movement.</p>
+  </details>
+</section>
+<section class="chap" id="art">
+  <div class="num" data-es="03 · Recursos gráficos">03 · Artwork</div>
+  <h2 data-es="Del vector al menú">From vector to menu</h2>
+  <p class="note" data-es="Una referencia de Codex puede orientar la silueta y el color. No se convierte sola en un vector editable. Para este icono empezamos directamente con formas en una cuadrícula de 32 × 32.">A Codex reference can help with silhouette and color. It doesn't automatically become an editable vector. This icon started directly as shapes on a 32 × 32 grid.</p>
+  <div class="art">
+    <article>
+      <div class="preview"><img src="art/tideheart.svg" width="100" height="100" alt=""><div class="swatches" aria-hidden="true"><i style="--c:#804032"></i><i style="--c:#ffc756"></i><i style="--c:#00619a"></i><i style="--c:#30ead3"></i><i style="--c:#104673"></i><i style="--c:#f3fff2"></i></div></div>
+      <h3>01 / VectorCraft</h3>
+      <p data-es="El SVG original separa el bronce, el agua y el corazón. VectorCraft 0.27 abre los grupos y guarda el original editable.">The SVG separates bronze, water and heart. VectorCraft 0.27 imports the groups and saves an editable master.</p>
+      <a href="art/tideheart.vectorcraft" download data-es="Archivo editable ↓">Editable file ↓</a>
+    </article>
+    <article>
+      <div class="preview gray"><figure><img class="pixel" width="32" height="32" alt="" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png"><figcaption>1×</figcaption></figure><figure><img class="pixel" width="96" height="96" alt="" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png"><figcaption>3×</figcaption></figure></div>
+      <h3>02 / PNG</h3>
+      <p data-es="Exportá con fondo transparente y sin márgenes extra. Mirá la silueta a tamaño real antes de ajustar detalles.">Export a transparent texture with no extra margins. Check the silhouette at its real size before refining details.</p>
+      <a href="src/main/resources/assets/ancient_relics/textures/item/tideheart.png" data-es="Ver textura real →">View texture →</a>
+    </article>
+    <article>
+      <div class="preview dark"><img class="pixel" width="54" height="54" alt="" src="src/main/resources/assets/ancient_relics/textures/item/tideheart.png"><span data-es="Bastón de marea">Tideheart Staff</span></div>
+      <h3>03 / Java</h3>
+      <p data-es="El menú usa el icono PNG. El arma que llevás en la mano tiene su propio modelo 3D de cubos y una paleta en textures/item. Java dibuja el nivel y la recarga.">The menu uses the PNG icon. Your held weapon has a separate 3D model of cuboids and a palette in textures/item. Java draws the level and cooldown.</p>
+      <a href="src/client/java/dev/ancientrelics/TideheartScreen.java" data-es="Ver pantalla Java →">View screen code →</a>
+    </article>
+  </div>
+  <details>
+    <summary data-es="De dónde salen los modelos 3D">Where the 3D models come from</summary>
+    <p data-es="En art/weapons, models.cjs genera los tres modelos JSON del mod. arsenal.cjs lee esa misma geometría y los colores de alloy.svg para dibujar la lámina de arriba. Si editás la paleta, exportala también como textures/item/alloy.png.">In art/weapons, models.cjs builds the three JSON models. arsenal.cjs reads those same shapes and the colors from alloy.svg to draw the illustration above. If you edit the palette, also export it to textures/item/alloy.png.</p>
+    <a href="art/weapons/models.cjs" data-es="Ver generador →">View generator →</a>
+  </details>
+  <details>
+    <summary data-es="Volver a exportar desde VectorCraft">Re-export from VectorCraft</summary>
+    <p data-es="En este PC, desde PowerShell en la raíz del proyecto. Este comando reemplaza la textura del mod por el diseño guardado en el archivo nativo.">On this PC, in PowerShell at the project root. This replaces the mod texture with the design saved in the native file.</p>
+    <div class="line"><code>&amp; $env:VC --safe-mode convert art/tideheart.vectorcraft src/main/resources/assets/ancient_relics/textures/item/tideheart.png --width 32 --height 32 --background transparent</code></div>
+  </details>
+</section>
+<section class="chap" id="code">
+  <div class="num" data-es="04 · Desarrollo">04 · Development</div>
+  <h2 data-es="Seguí el pulso en Java">Trace the pulse in Java</h2>
+  <div class="grid">
+    <div>
+      <h3 data-es="Un botón, una petición, una decisión">One button, one request, one decision</h3>
+      <p class="note" data-es="El botón envía una petición vacía. El servidor comprueba quién la envió, qué lleva en la mano, si terminó la recarga y qué monstruos puede alcanzar. El cliente no elige los objetivos ni los puntos.">The button sends an empty request. The server checks the sender, held item, cooldown and visible monsters in range. The client cannot choose targets or award points.</p>
+      <div class="docs">
+        <a href="src/client/java/dev/ancientrelics/TideheartScreen.java">TideheartScreen</a>
+        <a href="src/main/java/dev/ancientrelics/AncientRelics.java">PulseRequest</a>
+        <a href="src/main/java/dev/ancientrelics/Tideheart.java">Tideheart.pulse()</a>
+        <a href="src/main/java/dev/ancientrelics/Quests.java">Quests</a>
+        <a href="src/main/java/dev/ancientrelics/TideSentinel.java">TideSentinel</a>
+        <a href="src/client/java/dev/ancientrelics/RelicHud.java">RelicHud</a>
+        <a href="src/client/java/dev/ancientrelics/RelicEffects.java">RelicEffects</a>
+      </div>
+      <p class="lockup" data-es="El servidor guarda la misión en el jugador y la resonancia en cada objeto. El cristal dorado solo indica el momento de actuar: el servidor vuelve a validar el alcance y la línea de visión cuando llega el pulso.">The server saves the quest on the player and resonance on each item. The golden crystal is just a cue. When the request arrives, the server checks range and line of sight again.</p>
+    </div>
+    <div>
+      <h3 data-es="Pruebas y compilación">Tests and build</h3>
+      <p class="note" data-es="En PowerShell, en la raíz del proyecto. La primera línea selecciona el JDK local solo para esta sesión.">Run in PowerShell at the project root. The first line selects the local JDK for this session only.</p>
+      <div class="line"><code>$env:JAVA_HOME = (Resolve-Path .\.tools\jdk-21).Path
+.\gradlew.bat build</code></div>
+      <p class="note" data-es="El build ejecuta los GameTests de servidor y deja ancient-relics-0.2.0.jar en build/libs. Probá el aspecto, el sonido y el multijugador por separado.">The build runs server GameTests and puts ancient-relics-0.2.0.jar in build/libs. Check visuals, sound and multiplayer separately.</p>
+      <a href="src/gametest/java/dev/ancientrelics/" data-es="Leer los GameTests →">Read the GameTests →</a>
+    </div>
+  </div>
+  <details>
+    <summary data-es="Qué demuestra el proyecto y qué queda fuera">What the project demonstrates and what it doesn’t</summary>
+    <p data-es="Los tres objetos tienen habilidades y nivel propio. El servidor valida paquetes, conserva la misión con Fabric Attachments y guarda la senda y la resonancia con componentes del objeto. Los GameTests comprueban también la lectura de NBT anterior. Del lado del cliente hay menú, HUD, modelo animado y avisos sobre el terreno.">Three items have abilities and individual levels. The server validates packets, persists the quest with Fabric Attachments and stores the path and resonance in item components. GameTests also check old NBT data. Client code includes a menu, HUD, animated model and terrain warnings.</p>
+    <p class="note" data-es="El faro demuestra generación de estructuras y botín en biomas existentes. No añade biomas ni dimensiones. No usamos capacidades de Forge, mixins propios ni OpenGL directo, y las pruebas funcionales no miden rendimiento.">The beacon demonstrates structure generation and loot in existing biomes, not new biomes or dimensions. The project does not use Forge capabilities, custom mixins or raw OpenGL. Functional tests are not performance benchmarks.</p>
+    <div class="docs">
+      <a href="src/main/java/dev/ancientrelics/SentinelMovement.java" data-es="Movimiento del Custodio →">Sentinel movement →</a>
+      <a href="src/client/java/dev/ancientrelics/SentinelRunes.java" data-es="Marcas del suelo →">Ground cues →</a>
+      <a href="src/main/resources/data/ancient_relics/worldgen/structure/tide_beacon.json" data-es="Generación del faro →">Beacon generation →</a>
+      <a href="src/main/resources/data/ancient_relics/loot_table/chests/tide_beacon.json" data-es="Botín →">Loot →</a>
+    </div>
+  </details>
+  <details>
+    <summary data-es="Evolución del combate: capturas del prototipo">Combat development: early prototype shots</summary>
+    <p data-es="Estas imágenes muestran el diseño anterior. El jefe pasó de un duelo de reflejos a alternar ataques. Las flechas y el reloj dejaron paso a grietas y espuma que siguen la altura de cada bloque.">These are earlier designs. The boss went from a reflection challenge to alternating attacks. Cracks and foam now follow block surfaces instead of drawing arrows and a timer.</p>
+    <div class="docs">
+      <a href="art/playtest/sentinel.png" data-es="Jefe inicial →">Early boss →</a>
+      <a href="art/playtest/duel.png" data-es="Primer duelo →">First duel →</a>
+      <a href="art/playtest/lane.png" data-es="Flechas originales →">Original arrows →</a>
+      <a href="art/playtest/geyser.png" data-es="Reloj original →">Original timer →</a>
+    </div>
+  </details>
+  <details>
+    <summary data-es="¿Necesitamos un Minecraft Mod Studio?">Do we need a Minecraft Mod Studio?</summary>
+    <p data-es="Todavía no. Software Studio sirve para revisar esta guía y la experiencia visual. Detectó Gradle, pero no vinculó automáticamente las pruebas de Java. Para la mecánica usá Fabric y GameTest. Si el mismo trabajo se repite en varias reliquias, ahí vale la pena automatizarlo.">Not yet. Software Studio helps review this guide and the visual experience. It detected Gradle but didn't automatically link the Java tests. Use Fabric and GameTest for behavior. Automate a task once several relics need it.</p>
+  </details>
+  <div class="docs">
+    <a href="README.md">README</a>
+    <a href="https://docs.fabricmc.net/1.21.1/develop/getting-started/launching-the-game" data-es="Arranque con Fabric ↗">Fabric launch ↗</a>
+    <a href="https://docs.fabricmc.net/1.21.1/develop/rendering/gui/custom-screens" data-es="Pantallas en Fabric ↗">Fabric screens ↗</a>
+    <a href="https://docs.fabricmc.net/1.21.1/develop/items/custom-data-components" data-es="Datos del objeto ↗">Item data ↗</a>
+  </div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>Ancient Relics · 0.2.0</span><a href="#top" data-es="Volver arriba ↑">Back to top ↑</a></div></footer>
+<script>
+const language = document.getElementById('language');
+const cast = document.getElementById('cast');
+const translations = [...document.querySelectorAll('[data-es]')];
+for (const el of translations) el.dataset.en = el.textContent;
+let es = location.hash === '#es' || (location.hash !== '#en' && navigator.language.startsWith('es'));
+let points = 0;
+const bars = document.querySelectorAll('.meter i');
+function showProgress() {
+  const level = points >= 8 ? 3 : points >= 3 ? 2 : 1;
+  document.getElementById('rank').textContent = es
+    ? 'Nivel ' + level + ' · Radio: ' + (level + 3) + ' bloques'
+    : 'Level ' + level + ' · Radius: ' + (level + 3) + ' blocks';
+  document.getElementById('progress').textContent = (es ? 'Resonancia: ' : 'Resonance: ') + points + ' / 8';
+  bars.forEach((bar, i) => bar.classList.toggle('hit', i < points));
+  cast.textContent = points === 8 ? (es ? 'Nivel máximo' : 'Max level') : cast.dataset[es ? 'es' : 'en'];
+  cast.disabled = points === 8;
+}
+function translate() {
+  document.documentElement.lang = es ? 'es' : 'en';
+  document.title = 'Ancient Relics · ' + (es ? 'Guía de campo' : 'Field guide');
+  language.textContent = es ? 'EN' : 'ES';
+  language.lang = es ? 'en' : 'es';
+  language.ariaLabel = es ? 'Switch to English' : 'Cambiar a español';
+  for (const el of translations) el.textContent = el.dataset[es ? 'es' : 'en'];
+  for (const b of document.querySelectorAll('.copy')) b.textContent = es ? 'Copiar' : 'Copy';
+  showProgress();
+}
+for (const code of document.querySelectorAll('.line code')) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'copy';
+  b.setAttribute('aria-live', 'polite');
+  let timer;
+  b.onclick = async () => {
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      b.textContent = es ? 'Copiado' : 'Copied';
+    } catch {
+      const selection = getSelection();
+      selection.selectAllChildren(code);
+      b.textContent = 'Ctrl+C';
+    }
+    timer = setTimeout(() => b.textContent = es ? 'Copiar' : 'Copy', 2000);
+  };
+  code.after(b);
+}
+cast.onclick = () => { points = Math.min(points + 1, 8); showProgress(); };
+document.getElementById('reset').onclick = () => { points = 0; showProgress(); };
+language.onclick = () => { es = !es; translate(); };
+translate();
+</script>
+</body>
+</html>
